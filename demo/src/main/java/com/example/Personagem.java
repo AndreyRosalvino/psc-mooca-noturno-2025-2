@@ -2,11 +2,24 @@ package com.example;
 ;
 
 public class Personagem {
-String nome;
-int energia = 10;
-int fome = 0;
-int sono = 0;
+private String nome;
+private int energia = 10;
+private int fome = 0;
+private int sono = 0;
 
+
+public Personagem (String nome, int energia, int fome, int sono){
+    this.nome = nome;
+    System.out.println(energia);
+    System.out.println(this.energia);
+    if(energia >= 0 && energia <= 10)
+    this.energia = energia;
+    if(fome >=0 && fome <= 10)
+    this.fome = fome;
+    if(sono >= 0 && sono<= 10)
+    this.sono = sono;
+
+}
 
 public void cacar (){
     if(energia >= 2) {
